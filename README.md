@@ -1,7 +1,48 @@
 # Vida Nova
 
-Vida Nova é um simulador de vida acessível para Windows, feito para jogar com leitor de tela. Você cria um personagem, mora numa casa, trabalha, faz amigos e cuida da rotina numa cidade com cinco bairros.
+Vida Nova é um simulador de vida acessível para Windows, feito para
+jogar com leitor de tela. Você cria um personagem, mora numa casa,
+trabalha, faz amigos e cuida da rotina numa cidade com cinco bairros,
+escola em três turnos, universidade e floresta para explorar. O jogo
+fala português, inglês, espanhol, francês, alemão e italiano, com
+manual na pasta docs em cada idioma.
 
-A versão mais recente fica nas releases deste repositório, no arquivo ZIP portátil. Extraia a pasta Vida Nova e execute VidaNova.exe.
+Na primeira abertura, o jogo fala só o nome do idioma sugerido pelo
+computador e espera a escolha com as setas e Enter. Depois da
+escolha, ele verifica o áudio, fala o resultado e abre o menu
+principal. Um bip discreto e constante marca a passagem
+centralizada à frente ou atrás, como a entrada de um banheiro. O item
+Aprender os sons, no menu principal, lista os sons do jogo por
+categoria: as setas tocam cada som, Enter repete e Espaço repete a
+cada segundo. O calendário segue o ano real, com ano bissexto e
+feriados nacionais, e os horários de fim de semana e feriado valem
+para escola, universidade, banco, biblioteca e cantinas. Nas ruas,
+carros, bicicletas e pessoas atravessam os bairros durante o dia, com
+a aproximação audível de longe e do lado de onde vem: um passo para o
+lado desvia, e ficar na faixa machuca.
 
-Depois de instalado, o próprio jogo verifica se há versão nova ao abrir e pelo item Verificar atualização do menu principal. Ele pergunta antes de atualizar, guarda seus saves e suas configurações durante a troca e reabre na versão nova.
+São 17 empregos com bancada e gestor alcançáveis. Três deles têm
+rotina própria: a clínica de psicologia na Colina, com agenda de
+sessões, sigilo e home office pelo computador de casa; a rádio, com
+turno em blocos de abertura, música, notícia da cidade, entrevista,
+ouvinte e anúncio, e audiência que reage ao que vai ao ar; e a
+padaria, com fornadas de madrugada, fila de moradores, caixa, fiado
+e encomenda. As profissões conversam entre si e com a cidade: a
+reputação da clínica vira anúncio na rádio, a notícia da rádio sai
+dos eventos reais e o padeiro compra insumo de gente conhecida. Os
+menus também aceitam W e S para navegar, além das setas.
+
+A versão mais recente fica nas releases deste repositório, no arquivo
+ZIP portátil. Extraia a pasta Vida Nova e execute VidaNova.exe.
+
+Quem está na 3.5.0 ou em versão mais nova atualiza pelo próprio jogo.
+Quem vem de versão anterior à 3.5.0 instala esta uma última vez pelo
+pacote completo, copiando a pasta saves e o arquivo configuracoes.json
+da cópia antiga. Se o download parar, o trecho baixado fica guardado e
+a verificação seguinte retoma de onde parou, mesmo em outra abertura do
+jogo. Pacote com o programa igual ao já instalado é recusado antes da
+troca. Depois de instalado, o próprio jogo verifica se há versão nova
+ao abrir e pelo item Verificar atualização do menu principal. Ele
+pergunta antes de atualizar, num menu Sim ou Não com foco no Não,
+guarda seus saves e suas configurações durante a troca e reabre na
+versão nova.
