@@ -32,10 +32,26 @@ reputação da clínica vira anúncio na rádio, a notícia da rádio sai
 dos eventos reais e o padeiro compra insumo de gente conhecida. Os
 menus também aceitam W e S para navegar, além das setas.
 
+Em Configurações, na área Navegação e anúncios, ficam duas escolhas
+separadas. Setas para andar escolhe entre quatro setas, o modo de
+sempre, e duas setas: cima anda para a frente, baixo recua sem virar
+e esquerda e direita giram o personagem, toque girando quarenta e
+cinco graus e segurar girando suave, com anúncio do rumo ao soltar e
+diagonais. Som binaural posiciona pessoas, objetos, bipes, parede,
+porta, passagem e trânsito ao redor da cabeça com fone de ouvido; se
+o computador não aceitar, o próprio item avisa e o jogo usa o som
+comum. Uma escolha não muda a outra, e o padrão continua quatro
+setas e binaural desligado.
+
 A versão mais recente fica nas releases deste repositório, no arquivo
 ZIP portátil. Extraia a pasta Vida Nova e execute VidaNova.exe.
 
-Quem está na 3.5.0 ou em versão mais nova atualiza pelo próprio jogo.
+Quem está na 3.8.1 atualiza pelo próprio jogo, inclusive em pasta
+com espaço no nome. Quem ficou na 3.7.0 ou na 3.8.0 numa pasta com
+espaço segue uma vez o caminho manual: pacote completo extraído por
+cima, sem apagar a pasta saves nem o configuracoes.json, ou renomear
+a pasta sem espaço e atualizar pelo menu. Quem está na 3.5.0 ou em
+versão mais nova numa pasta sem espaço atualiza pelo próprio jogo.
 Quem vem de versão anterior à 3.5.0 instala esta uma última vez pelo
 pacote completo, copiando a pasta saves e o arquivo configuracoes.json
 da cópia antiga. Se o download parar, o trecho baixado fica guardado e
