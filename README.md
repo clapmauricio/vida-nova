@@ -46,12 +46,14 @@ setas e binaural desligado.
 A versão mais recente fica nas releases deste repositório, no arquivo
 ZIP portátil. Extraia a pasta Vida Nova e execute VidaNova.exe.
 
-Quem está na 3.8.1 atualiza pelo próprio jogo, inclusive em pasta
-com espaço no nome. Quem ficou na 3.7.0 ou na 3.8.0 numa pasta com
-espaço segue uma vez o caminho manual: pacote completo extraído por
-cima, sem apagar a pasta saves nem o configuracoes.json, ou renomear
-a pasta sem espaço e atualizar pelo menu. Quem está na 3.5.0 ou em
-versão mais nova numa pasta sem espaço atualiza pelo próprio jogo.
+Quem está na 3.8.1 ou na 3.9.0 instala a 3.9.1 uma vez pelo pacote
+completo, extraindo a pasta Vida Nova por cima da pasta atual, sem
+apagar a pasta saves nem o configuracoes.json: o atualizador dessas
+versões lia o redirecionamento do servidor como recusa e dizia que o
+download não completou. Da 3.9.1 em diante, a atualização volta a
+baixar pelo próprio jogo, inclusive em pasta com espaço no nome.
+Quem ficou na 3.7.0 ou na 3.8.0 segue o mesmo caminho manual uma
+vez.
 Quem vem de versão anterior à 3.5.0 instala esta uma última vez pelo
 pacote completo, copiando a pasta saves e o arquivo configuracoes.json
 da cópia antiga. Se o download parar, o trecho baixado fica guardado e
