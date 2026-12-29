@@ -43,7 +43,7 @@ outra. Setas para andar escolhe entre quatro setas, o modo de
 sempre, e duas setas: cima anda para a frente, baixo recua sem virar
 e esquerda e direita giram o personagem, toque girando quarenta e
 cinco graus e segurar girando suave, com anúncio do rumo ao soltar e
-diagonais. Som binaural posiciona pessoas, objetos, bipes, parede,
+diagonais. Ctrl com esquerda ou direita anda de lado, sem girar. Som binaural posiciona pessoas, objetos, bipes, parede,
 porta, passagem e trânsito ao redor da cabeça com fone de ouvido; se
 o computador não aceitar, o próprio item avisa e o jogo usa o som
 comum. Uma escolha não muda a outra, e o padrão continua quatro
@@ -52,7 +52,7 @@ setas e binaural desligado.
 A versão mais recente fica nas releases deste repositório, no arquivo
 ZIP portátil. Extraia a pasta Vida Nova e execute VidaNova.exe.
 
-Quem está na 4.0.0 atualiza pelo próprio jogo para a 4.0.1, a correção do Esc na criação de personagem: apertar Esc ou escolher Voltar em qualquer passo da criação cancela e volta ao menu principal, sem erro, sem criar personagem à força e sem tocar nos saves. A 4.0.0 foi a revolução de coerência: desmaios acordam onde o texto diz, dormir em qualquer lugar com a tecla Z cobrando o lugar ruim, terapia do jogador na clínica presencial ou on-line, conversa sem sim ou não sem sentido, chuva e vento abafados sob teto e voz interna SAPI5 verificando as vozes de verdade. Quem está na 3.9.1 ou na 3.10.0 também atualiza pelo próprio jogo. Quem está na 3.8.1 ou
+Quem está na 4.0.1 atualiza pelo próprio jogo para a 4.0.2, a correção do atropelamento com saúde baixa: ser atingido por carro ou bicicleta a ponto de desmaiar leva ao Hospital Santa Cura sem erro, saúde zerada por outro motivo hospitaliza na hora, desmaio interrompe atividade longa e turno pagando só o trabalhado, e no modo de duas setas Ctrl com esquerda ou direita anda de lado sem girar. A 4.0.1 corrigiu o Esc na criação de personagem: apertar Esc ou escolher Voltar em qualquer passo da criação cancela e volta ao menu principal, sem erro, sem criar personagem à força e sem tocar nos saves. A 4.0.0 foi a revolução de coerência: desmaios acordam onde o texto diz, dormir em qualquer lugar com a tecla Z cobrando o lugar ruim, terapia do jogador na clínica presencial ou on-line, conversa sem sim ou não sem sentido, chuva e vento abafados sob teto e voz interna SAPI5 verificando as vozes de verdade. Quem está na 3.9.1 ou na 3.10.0 também atualiza pelo próprio jogo. Quem está na 3.8.1 ou
 na 3.9.0 instala esta versão uma vez pelo pacote completo, extraindo
 a pasta Vida Nova por cima da pasta atual, sem apagar a pasta saves
 nem o configuracoes.json: o atualizador dessas versões lia o
